@@ -1,0 +1,48 @@
+朱钊利，郭玉荣，水平及竖向地震作用下多高层RC框架混合试验，哈尔滨工业大学学报，2023.1网络首发
+
+郭玉荣，姚思盈，震损钢筋混凝土柱的残余抗震性能试验研究，湖南大学学报，2022, 49(9):1-8
+
+郭玉荣，朱钊利. 水平及竖向地震下的钢筋混凝土框架混合试验方法，地震工程与工程振动，2022，42(3):43-51
+
+郭玉荣，龙沐恩.基于改进IMK 恢复力模型的钢筋混凝土柱参数识别与应用，湖南大学学报，2021, 48(1)：126-134
+
+陈凡，郭玉荣.基于AUKF的框架结构离线模型更新混合试验方法，地震工程与工程振动，2020，40(1):162-170
+
+邓百川, 郭玉荣, 许斌. 部分加速度测量下结构恢复力与质量非参数化识别方法，振动与冲击, 2020,39(8): 23-32
+
+郭玉荣，黄强. 子结构拟动力试验边界条件模拟方法. 湖南大学学报，2017, 44(4)，68-75
+
+黄民元，郭玉荣. NetSLabOSR远程协同拟动力试验平台的开发研究. 湖南大学学报，2017, 44(1)，87-94
+
+黄民元，郭玉荣. 子结构拟动力试验平台NetSLabOSR开发与试验应用. 哈尔滨工业大学学报，2016，48(9)，89-94
+
+郭玉荣，张楠. 近距离爆炸荷载作用下砌体墙动态响应及破坏过程的数值模拟. 湖南大学学报，2016, 43(1):61-67
+
+郭玉荣，刘钟真. 基于OpenSees的子结构拟动力试验方法研究. 湖南大学学报，2015, 42(9):1-7
+
+郭玉荣，黄民元. 防屈曲耗能支撑钢管混凝土柱－钢梁组合框架子结构拟动力试验研究. 建筑结构学报，2014, 35(11): 62-68
+
+W.H. He , Y. Xiao , Y.R. Guo, Y.L. Fan，Pseudo-dynamic testing of hybrid frame with steel beams bolted to CFT columns, Journal of Constructional Steel Research, 2013,88(9): 123–133
+
+Yan Xiao, Yurong Guo, Pingsheng Zhu, Sashi K. Kunnath, Geoffrey R. Martin. Networked Pseudodynamic Testing of Bridge Pier and Precast Pile Foundation. Engineering Structures，2012, 38(5):32–41
+
+郭玉荣，郭磊，肖岩. 基于元胞自动机理论的紧急人员疏散模拟. 湖南大学学报，2011，38(11)：25-29, ISSN 1674-2974
+
+范云蕾，郭玉荣，肖岩，何文辉. 多层框架结构远程协同拟动力试验研究. 土木工程学报，2011，44(2)：28-35
+
+Yurong Guo , Zhimao Wang , Yan Xiao. Seismic Behavior of Buckling Restrained Braced Composite
+
+郭玉荣，曾东，肖岩. 桥梁结构远程协同拟动力试验平台开发. 湖南大学学报,2009,36(9):1-6
+
+范云蕾,郭玉荣,肖岩,李凤武,单波. 单层结构远程协同拟动力试验平台开发. 地震工程与工程振动，2007，27(3):77-82
+
+郭玉荣，赵继承，邹银生. 边坡地层建模方法剖析及一种新建模方法. 湖南大学学报2007，34(2):16-20
+
+Yurong Guo，Qing Hu, Yan Xiao. DISCUSSION OF PAPER，Online hybrid test by Internet linkage of distributed test-analysis domains by Peng Pan, Motohide Tada and Masayoshi Nakashima, Earthquake Engineering and Structural Dynamics 2005;34:1407-1425. Earthquake Engineering and Structural Dynamics, 2006, 35(12):1581–1583
+
+郭玉荣，张国伟，肖岩，刘一江，张捷. 单自由度结构远程分析及拟动力试验平台. 湖南大学学报, 2006，33(2)：18-21
+
+Shan Bo, Xiao Yan, Guo Yurong. Residual performance of FRP-retrofitted RC columns after being subjected to cyclic loading damage. ASCE, Journal of Composites for Construction, 2006, 10(4): 304-312
+
+肖岩，胡庆，郭玉荣，易伟建，朱平生. 结构拟动力远程协同试验网络平台的开发研究. 建筑结构学报. 2005,26(3):122-129
+
